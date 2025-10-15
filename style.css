@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.quote-box {
+  margin-bottom: 20px;
+}
+
+#quote {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 10px;
+  min-height: 60px;
+}
+
+#author {
+  color: #777;
+  font-style: italic;
+}
+
+#new-quote {
+  background: #ee0979;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+#new-quote:hover {
+  background: #ff6a00;
+  transform: scale(1.05);
+}
